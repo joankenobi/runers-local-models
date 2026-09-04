@@ -20,14 +20,15 @@
 @REM   --top-k 64 ^
 @REM   --parallel 1 ^
 @REM   --log-verbosity 4 ^
+    @REM --mmproj ../models/gemma-4-E4B-it-UD-Q4_K_XL/mmproj-BF16.gguf ^
 
 ..\llama-server.exe ^
     --model ../models/gemma-4-E4B-it-UD-Q4_K_XL/gemma-4-E4B-it-UD-Q4_K_XL.gguf ^
-    --mmproj ../models/gemma-4-E4B-it-UD-Q4_K_XL/mmproj-BF16.gguf ^
     --model-draft ../models/gemma-4-E4B-it-UD-Q4_K_XL/mtp-gemma-4-E4B-it.gguf ^
     -cmoe ^
     -t 8 ^
-    --spec-draft-n-max 5 ^
+    --spec-draft-n-max 1 ^
+    --spec-type draft-mtp ^
     --port 8080 ^
     --temp 1.0 ^
     --top-p 0.95 ^
@@ -39,4 +40,6 @@
     --cache-type-v-draft q8_0 ^
     --ctx-size 131072 ^
     --fit off ^
+    --tools all ^
     --log-verbosity 4 ^
+    --alias gemma-4-E4B

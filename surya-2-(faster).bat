@@ -28,5 +28,3 @@
     --temp 0.0 ^
     --port 8080 ^
     --log-verbosity 4 ^
-    --repeat-penalty 1.1 ^
-    --presence-penalty 0.1 ^

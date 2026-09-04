@@ -32,15 +32,10 @@
     @REM --repeat-penalty 3 ^
 
 ..\llama-server.exe ^
-    --model ../models/LightOnOCR-2-1B-BF16/LightOnOCR-2-1B-Q8_0.gguf ^
-    --mmproj ../models/LightOnOCR-2-1B-BF16/mmproj-F32.gguf ^
-    --jinja ^
+    --model ../models/Qwen2-VL-2B-Instruct-Q4_K_M/Qwen2.5-VL-7B-Instruct-Q4_K_S.gguf ^
+    --mmproj ../models/Qwen2-VL-2B-Instruct-Q4_K_M/mmproj-BF16.gguf ^
     --port 8080 ^
     --log-verbosity 4 ^
-    --repeat-penalty 3 ^
-    -ngl 30 ^
-    --cache-idle-slots ^
-    --cache-type-k q8_0 ^
-    --cache-type-v q8_0 ^
-    --cache-type-k-draft q8_0 ^
-    --cache-type-v-draft q8_0 ^
+    --repeat-penalty 1 ^
+    --fit off ^
+    -t 8 ^
