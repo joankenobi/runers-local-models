@@ -31,12 +31,17 @@
 @REM     --repeat-penalty 1.2 ^
 @REM     --presence-penalty 0.1 ^
 
+ @REM debe ser formato: .wav
+
+
     @REM --model ..\..\_audiocpp-v0.7.2-bin-windows-x64-vulkan\models\qwen3-tts-12hz-0.6b-base-q8_0-GGUF\qwen3-tts-12hz-0.6b-base-q8_0.gguf ^
     @REM llama-tts -hf ggml-org/Qwen3-TTS-12Hz-1.7B-Base-GGUF -p "Hello world" --tts-lang english  --tts-speaker-file speaker.mp3 --output out.wav
+    @REM  --tts-speaker-file ../models/Qwen3-TTS-12Hz-1.7B-Base-Q4_K_M/audio_2.ogg ^
 ..\llama-tts.exe ^
     --model ../models/Qwen3-TTS-12Hz-1.7B-Base-Q4_K_M/Qwen3-TTS-12Hz-1.7B-Base-Q4_K_M.gguf ^
     --mmproj ../models/Qwen3-TTS-12Hz-1.7B-Base-Q4_K_M/mmproj-Qwen3-TTS-12Hz-1.7B-Base-Q8_0.gguf ^
     -p "Hola Nayarith Jimenez" ^
     --tts-lang spanish ^
-    --tts-speaker-file ../models/Qwen3-TTS-12Hz-1.7B-Base-Q4_K_M/audio_2.ogg ^ @REM debe ser formato: .wav
     --output ../out.wav
+
+powershell -c "(New-Object Media.SoundPlayer '../out.wav').PlaySync();"

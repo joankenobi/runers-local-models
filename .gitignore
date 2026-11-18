@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Log files and runtime persistence
+app.log
+last_event.json
+
+# OS specific files
+.DS_Store
+
+# Dependency installation folders (if used outside of virtual environments)
+node_modules/
+build/
+dist/
