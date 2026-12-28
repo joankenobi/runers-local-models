@@ -23,8 +23,11 @@
     @REM -n 4096 ^
 
 ..\llama-server.exe ^
-    --model ../models/Unlimited-OCR-Q4_K_M/Unlimited-OCR-Q4_K_M.gguf ^
-    --mmproj ../models/Unlimited-OCR-Q4_K_M/mmproj-Unlimited-OCR-F16.gguf ^
+    --model ../models/Unlimited-OCR-2/Unlimited-OCR-2-Q8_0.gguf ^
+    --mmproj ../models/Unlimited-OCR-2/mmproj-Unlimited-OCR-2-F16.gguf ^
+    --jinja ^
+    -np 1 ^
+    -c 32768 ^
     --temp 0.0 ^
     --port 8080 ^
     --log-verbosity 4 ^

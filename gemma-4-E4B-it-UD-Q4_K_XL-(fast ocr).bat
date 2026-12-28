@@ -24,7 +24,6 @@
 ..\llama-server.exe ^
     --model ../models/gemma-4-E4B-it-UD-Q4_K_XL/gemma-4-E4B-it-UD-Q4_K_XL.gguf ^
     --mmproj ../models/gemma-4-E4B-it-UD-Q4_K_XL/mmproj-BF16.gguf ^
-    -cmoe ^
     -t 8 ^
     --port 8080 ^
     --temp 1.0 ^
@@ -38,5 +37,8 @@
     --reasoning off ^
     --cache-type-k-draft q8_0 ^
     --cache-type-v-draft q8_0 ^
+    --spec-type draft-mtp ^
     --model-draft ../models/gemma-4-E4B-it-UD-Q4_K_XL/mtp-gemma-4-E4B-it.gguf ^
     --spec-draft-n-max 2 ^
+    --ctx-size 11072 ^
+    --gpu-layers all ^

@@ -29,16 +29,18 @@
     -cmoe ^
     -t 8 ^
     --port 8080 ^
-    --temp 1.0 ^
-    --top-p 0.95 ^
-    --top-k 64 ^
+    --temp 0.07 ^
+    --top-p 0.80 ^
+    --top-k 10 ^
+    --repeat-penalty 1.0 ^
     --cache-idle-slots ^
     --cache-type-k q8_0 ^
     --cache-type-v q8_0 ^
     --fit off ^
     --log-verbosity 4 ^
     --reasoning off ^
-    --ctx-size 61072 ^
     --cache-type-k-draft q8_0 ^
     --cache-type-v-draft q8_0 ^
+    --spec-type draft-mtp ^
     --spec-draft-n-max 2 ^
+    --ctx-size 11072 ^
